@@ -1,1 +1,1 @@
-Welcome to the slides.hyoo.ru wiki!
+- [[План захвата мира]]
